@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Atmos Silicon Labs | Practical VLSI Training in Hyderabad</title>
 <meta name="description" content="Hands-on VLSI training for engineering colleges and students: RTL design, synthesis, static timing analysis and physical design. Plus engineering services for semiconductor teams. Hyderabad, India.">
-<meta name="theme-color" content="#1A3987">
+<meta name="theme-color" content="#0A0B0F">
 <meta property="og:site_name" content="Atmos Silicon Labs">
 <meta property="og:title" content="Atmos Silicon Labs | Practical VLSI Training">
 <meta property="og:description" content="Learn chip design the way the industry does it. Workshops, skill development programs and interview preparation, from RTL to GDSII.">
@@ -305,6 +305,64 @@ footer{background:var(--ink);color:rgba(255,255,255,.55);border-top:1px solid va
 .reveal{opacity:0;transform:translateY(18px);transition:opacity .7s var(--ease),transform .7s var(--ease)}
 .reveal.in{opacity:1;transform:none}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.reveal{opacity:1;transform:none;transition:none}.strip{animation:none;flex-wrap:wrap;width:auto}.dot{animation:none}}
+
+/* ===== all-dark theme: black + Atmos blue ===== */
+:root{--mute:#9599A6;--line:#23262F;--soft:#0F1118;--bg:#0A0B0F;--card:#12141B}
+body{background:var(--bg);color:#fff}
+.lead{color:rgba(255,255,255,.72)}
+.kicker{color:var(--sky)}
+section{border-top:1px solid #15171E}
+.announce{background:var(--blue)}
+.announce b{color:#fff}
+header{background:rgba(10,11,15,.86);border-bottom-color:#1B1D25}
+.brand span{color:#fff}
+.links a{color:rgba(255,255,255,.75)}
+.links a:hover{color:var(--sky)}
+.menu-btn{background:transparent;border-color:#2A2D36}
+.menu-btn i{background:#fff}
+@media(max-width:980px){.links{background:var(--bg);border-bottom-color:#1B1D25}.links li{border-top-color:#1B1D25}}
+.btn.line{color:#fff;border-color:rgba(255,255,255,.3)}
+.btn.line:hover{border-color:#fff}
+.link{color:var(--sky)}
+.hero{background:radial-gradient(ellipse 60% 70% at 85% 20%,rgba(26,57,135,.45),transparent 70%),var(--bg)}
+.hero::before{background-image:linear-gradient(rgba(255,255,255,.05) 1px,transparent 1px),linear-gradient(90deg,rgba(255,255,255,.05) 1px,transparent 1px)}
+.hero h1 em{color:var(--sky)}
+.pill{background:var(--card);border-color:var(--line);color:rgba(255,255,255,.8)}
+.chip-card{border-color:#232838;box-shadow:0 40px 90px -40px rgba(26,57,135,.8)}
+.trust div,.card,.prog,.step,.person,.batches,.form{background:var(--card);border-color:var(--line)}
+.trust b,.card h3,.price,.batch h4,.step h3,.person h3,.why h3,.form h3{color:#fff}
+.trust b i,.why b{color:var(--sky)}
+.card p,.prog-body>p,.step p,.why p,details p{color:rgba(255,255,255,.7)}
+.card:hover{border-color:var(--blue);box-shadow:0 24px 60px -30px rgba(26,57,135,.8)}
+.ico{background:rgba(26,57,135,.3)}
+.ico svg{stroke:var(--sky)}
+#programs,#why,#team{background:var(--soft)}
+.prog:hover{box-shadow:0 30px 70px -36px rgba(26,57,135,.7)}
+.prog-top{background:#06070A;border-bottom:1px solid var(--line)}
+.facts{border-top-color:var(--line)}
+.facts li{border-bottom-color:var(--line)}
+.flow span{background:var(--card);border-color:var(--line);color:rgba(255,255,255,.8)}
+.flow span.arrow{background:none;color:var(--sky)}
+.batch{border-bottom-color:var(--line)}
+.cal{border-color:var(--line)}
+.cal b{color:#fff}
+.status{background:rgba(26,57,135,.35);color:#C7D3F5}
+.why div{border-top-color:var(--blue)}
+.step::before{color:var(--sky)}
+.cover{background:linear-gradient(135deg,#1A3987,#0E1F55);border:1px solid #2B4796}
+.cover .kicker{color:#C7D3F5}
+.cover li::before{background-color:rgba(255,255,255,.22)}
+.person p{color:var(--sky)}
+summary{color:#fff}
+details,details:first-of-type{border-color:var(--line)}
+#contact{background:var(--bg)}
+.form>p,label{color:rgba(255,255,255,.75)}
+input,select,textarea{background:#0A0B0F;border-color:#2A2D36;color:#fff}
+input:focus,select:focus,textarea:focus{background:#0A0B0F;border-color:var(--sky);box-shadow:0 0 0 4px rgba(26,57,135,.35)}
+input::placeholder,textarea::placeholder{color:#6E7380}
+select option{background:#12141B;color:#fff}
+footer{background:#06070A}
+summary::after{color:var(--sky)}
 </style>
 </head>
 <body>
@@ -320,7 +378,7 @@ footer{background:var(--ink);color:rgba(255,255,255,.55);border-top:1px solid va
 <header>
   <nav class="wrap nav" aria-label="Main">
     <a class="brand" href="#top" aria-label="Atmos Silicon Labs home">
-      <img src="assets/logo-mark-dark.png" alt="">
+      <img src="assets/logo-mark-light.png" alt="">
       <span>ATMOS<small>SILICON LABS</small></span>
     </a>
     <button class="menu-btn" aria-label="Open menu" aria-expanded="false" aria-controls="links"><i></i><i></i><i></i></button>
